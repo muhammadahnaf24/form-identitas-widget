@@ -16,7 +16,6 @@ type Props = {
 
 function FormIdentitas({ config }: Props) {
   const { form, tanggalHariIni } = useFormIdentitas({ noReg: config?.noReg });
-  // 3. Logika Print tetap di sini karena ia merender komponen UI <PrintPage />
   const printHalaman = () => {
     const html: string = renderToStaticMarkup(
       <PrintPage config={config} data={form} tanggal={tanggalHariIni} />,
