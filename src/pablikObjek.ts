@@ -1,0 +1,1 @@
+export const AlamatDasar = 'http://localhost:8080/'

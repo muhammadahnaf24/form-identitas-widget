@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@media print {
+  @page {
+    margin: 15mm;
+    size: A4 portrait;
+  }
+}
+
+.root {
+  font-family: "Times New Roman", Times, serif;
+  color: #000;
+  width: 100%;
+  max-width: 210mm;
+  margin: 0 auto;
+  background: white;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* Ensure borders are printed purely black */
+.root * {
+  border-color: #000 !important;
+}
