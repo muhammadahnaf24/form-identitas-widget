@@ -21,8 +21,7 @@ const PrintPage: React.FC<Props> = ({ data, tanggal }) => {
         <div className="flex items-center gap-6">
           <img src={logo} alt="Logo" className="w-[80px] h-auto" />
           <div className="font-bold text-xl leading-snug">
-            RS. KRISTEN NGESTI <br />
-            WALUYO
+            RSK NGESTI WALUYO
           </div>
         </div>
         <div className="border border-black p-2">
