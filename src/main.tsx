@@ -8,6 +8,34 @@ declare global {
     FormIdentitasWidgetConfig?: {
       noReg: string;
       namaForm: string;
+      noRm: string;
+      noKtp?: string;
+      namaPasien: string;
+      tempatLahir?: string;
+      tanggalLahir?: string;
+      umurTahun?: number | string;
+      umurBulan?: number | string;
+      umurHari?: number | string;
+      existingTtd?: string;
+      jenisKelamin?: string;
+      status?: string;
+      agama?: string;
+      pendidikan?: string;
+      pekerjaan?: string;
+      noHp?: string;
+      alamat?: string;
+      desa?: string;
+      kecamatan?: string;
+      kabupaten?: string;
+      provinsi?: string;
+      penanggungJawab: {
+        nama?: string;
+        hubungan?: string;
+        hp?: string;
+        hp2?: string;
+        alamat?: string;
+        tandaTangan?: string;
+      };
     };
   }
 }
@@ -17,6 +45,33 @@ function mountFormIdentitasWidget() {
     window.FormIdentitasWidgetConfig = {
       noReg: "250101001",
       namaForm: "Formulir Identitas",
+      noRm: "",
+      noKtp: "",
+      namaPasien: "",
+      tempatLahir: "",
+      tanggalLahir: "",
+      umurTahun: "",
+      umurBulan: "",
+      umurHari: "",
+      jenisKelamin: "",
+      status: "",
+      agama: "",
+      pendidikan: "",
+      pekerjaan: "",
+      noHp: "",
+      alamat: "",
+      desa: "",
+      kecamatan: "",
+      kabupaten: "",
+      provinsi: "",
+      penanggungJawab: {
+        nama: "",
+        hubungan: "",
+        hp: "",
+        hp2: "",
+        alamat: "",
+        tandaTangan: "",
+      },
     };
   }
   let container = document.getElementById("form-identitas-widget");
