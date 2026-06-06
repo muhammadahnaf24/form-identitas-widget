@@ -12,6 +12,7 @@ export const useFormIdentitas = ({ noReg }: UseFormIdentitasProps) => {
   const [form, setForm] = useState<IDataPasien>({
     noReg: "",
     noRm: "",
+    kd_jns_rm: "",
     noKtp: "",
     namaPasien: "",
     tempatLahir: "",
