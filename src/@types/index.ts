@@ -1,6 +1,7 @@
 export interface IDataPasien {
   noReg: string;
   noRm: string;
+  kd_jns_rm: string;
   noKtp?: string;
   namaPasien: string;
   tempatLahir?: string;

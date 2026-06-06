@@ -1,10 +1,13 @@
 import { Routes, Route, MemoryRouter } from "react-router-dom";
 import FormIdentitas from "../pages/FormIdentitas";
 import PrintPage from "../pages/PrintPage";
+import type { dataPasien, dataUser } from "../pablikObjek";
 
-type WidgetConfig = {
+export type WidgetConfig = {
   noReg: string;
-  namaForm: string;
+  namaForm?: string;
+  dataPasien?: dataPasien;
+  dataUser?: dataUser;
 };
 
 type Props = {
