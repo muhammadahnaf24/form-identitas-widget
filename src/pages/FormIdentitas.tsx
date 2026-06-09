@@ -6,16 +6,17 @@ import PrintStyle from "./PrintPage.module.css?inline";
 import { BaseSignaturePad } from "../components/BaseSignaturePad";
 import Logo from "../assets/logo-rsknw.png";
 import { useFormIdentitas } from "../hooks/useFormIdentitas";
+import * as PablikObjek from '../pablikObjek'
 
 type Props = {
   config?: {
-    noReg: string;
-    namaForm?: string;
+    dataPasien: PablikObjek.dataPasien
+    dataUser: PablikObjek.dataUser
   };
 };
 
 function FormIdentitas({ config }: Props) {
-  const { form, tanggalHariIni } = useFormIdentitas({ noReg: config?.noReg });
+  const { form, tanggalHariIni } = useFormIdentitas({ noReg: config?.dataPasien.noReg });
   const printHalaman = () => {
     const html: string = renderToStaticMarkup(
       <PrintPage config={config} data={form} tanggal={tanggalHariIni} />,
@@ -25,7 +26,7 @@ function FormIdentitas({ config }: Props) {
   return (
     <div className={styles.root}>
       <div className={styles.header}>
-        <div>Form {config?.namaForm}</div>
+        {/* <div>Form {config?.namaForm}</div> */}
         <button className={styles.btn_print} onClick={printHalaman}>
           <svg
             xmlns="http://www.w3.org/2000/svg"

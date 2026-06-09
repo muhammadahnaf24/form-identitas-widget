@@ -1,11 +1,12 @@
 import styles from "./PrintPage.module.css";
 import type { IDataPasien } from "../@types";
 import logo from "../assets/logo-rsknw.png";
+import * as PablikObjek from '../pablikObjek'
 
 type Props = {
   config?: {
-    noReg: string;
-    namaForm?: string;
+    dataPasien: PablikObjek.dataPasien
+    dataUser: PablikObjek.dataUser
   };
   data?: IDataPasien;
   tanggal?: string;

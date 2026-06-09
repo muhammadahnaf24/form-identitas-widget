@@ -1,4 +1,4 @@
-import React from "react";
+
 import ReactDOM from "react-dom/client";
 import "./styles/index.css";
 import App from "./router/routes";
@@ -8,7 +8,6 @@ import * as PablikObjek from './pablikObjek'
 declare global {
   interface Window {
     FormIdentitasWidgetConfig?: {
-      noReg: string;
       dataPasien: PablikObjek.dataPasien
       dataUser: PablikObjek.dataUser
     };
@@ -18,9 +17,8 @@ declare global {
 function mountFormIdentitasWidget() {
   if (!window.FormIdentitasWidgetConfig) {
     window.FormIdentitasWidgetConfig = {
-      noReg: "250101001",
       dataPasien: {
-        noReg: "",
+        noReg: "260609008",
         namaForm: "",
         kd_jns_rm: "",
         noRm: "",
@@ -82,9 +80,9 @@ function mountFormIdentitasWidget() {
   const root = ReactDOM.createRoot(container);
 
   root.render(
-    <React.StrictMode>
-      <App config={window.FormIdentitasWidgetConfig} />
-    </React.StrictMode>,
+    // <React.StrictMode>
+    <App config={window.FormIdentitasWidgetConfig} />
+    // </React.StrictMode>,
   );
 }
 
