@@ -17,9 +17,13 @@
 }
 
 .container_konten {
+  flex: 1;
+  min-height: 0;
+  /* Penting agar flex-item bisa scroll jika konten lebih tinggi dari parent */
   border: 1px solid #000;
   padding: 15px;
   box-sizing: border-box;
+  overflow: auto;
 }
 
 .btn_print {
