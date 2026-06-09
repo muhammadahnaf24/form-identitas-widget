@@ -40,7 +40,7 @@ function FormIdentitas({ config }: Props) {
         </button>
       </div>
       <div className={styles.container_konten}>
-        <form className="mt-4 w-full p-4 bg-white font-sans text-sm text-gray-900">
+        <form className="mt-4 w-full p-4 bg-white font-sans text-sm text-gray-900 box-border m-0">
           <div className="grid grid-cols-3 items-center mb-6">
             <div className="flex justify-start ml-6">
               <img src={Logo} alt="Logo RSK NW" className="w-20" />
@@ -53,7 +53,7 @@ function FormIdentitas({ config }: Props) {
           </div>
 
           <div className="p-3 bg-white">
-            <h2 className="font-bold mb-3 text-[15px]">Identitas Pasien</h2>
+            <h2 className="font-bold mb-3 text-[15px] m-0">Identitas Pasien</h2>
 
             <div className="flex flex-col gap-2">
               <div className="flex items-center">
@@ -63,7 +63,7 @@ function FormIdentitas({ config }: Props) {
                   value={form.noKtp}
                   readOnly
                   type="text"
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -74,7 +74,7 @@ function FormIdentitas({ config }: Props) {
                   value={form.namaPasien}
                   readOnly
                   type="text"
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -85,7 +85,7 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.tempatLahir}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -96,7 +96,7 @@ function FormIdentitas({ config }: Props) {
                   value={form.tanggalLahir}
                   readOnly
                   type="text"
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -109,7 +109,7 @@ function FormIdentitas({ config }: Props) {
                       type="text"
                       value={form.umurTahun}
                       readOnly
-                      className="w-24 md:w-48 border border-gray-400 rounded-sm px-2 py-1 outline-none"
+                      className="w-24 md:w-48 border border-solid border-gray-400 rounded-sm px-2 py-1 outline-none box-border bg-transparent m-0 text-inherit font-[inherit]"
                     />
                     <span>Thn</span>
                   </div>
@@ -118,7 +118,7 @@ function FormIdentitas({ config }: Props) {
                       type="text"
                       readOnly
                       value={form.umurBulan}
-                      className="w-24 md:w-48 border border-gray-400 rounded-sm px-2 py-1 outline-none"
+                      className="w-24 md:w-48 border border-solid border-gray-400 rounded-sm px-2 py-1 outline-none box-border bg-transparent m-0 text-inherit font-[inherit]"
                     />
                     <span>Bln</span>
                   </div>
@@ -132,7 +132,7 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.jenisKelamin}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -143,7 +143,7 @@ function FormIdentitas({ config }: Props) {
                   value={form.status}
                   readOnly
                   type="text"
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -154,7 +154,7 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.agama}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -165,7 +165,7 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.pendidikan}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -176,7 +176,7 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.pekerjaan}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -187,14 +187,14 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.noHp}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
             </div>
           </div>
 
           <div className="p-3 bg-white">
-            <h2 className="font-bold mb-3 text-[15px]">Alamat Domisili</h2>
+            <h2 className="font-bold mb-3 text-[15px] m-0">Alamat Domisili</h2>
 
             <div className="flex flex-col gap-2">
               <div className="flex items-center">
@@ -204,7 +204,7 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.alamat}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -215,7 +215,7 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.desa}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -226,7 +226,7 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.kecamatan}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -237,7 +237,7 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.kabupaten}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -248,14 +248,14 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.provinsi}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
             </div>
           </div>
 
           <div className="p-3 bg-white">
-            <h2 className="font-bold mb-3 text-[15px]">Kontak Darurat</h2>
+            <h2 className="font-bold mb-3 text-[15px] m-0">Kontak Darurat</h2>
 
             <div className="flex flex-col gap-2">
               <div className="flex items-center">
@@ -265,7 +265,7 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.penanggungJawab.nama}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -276,7 +276,7 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.penanggungJawab.hubungan}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -287,7 +287,7 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.penanggungJawab.alamat}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -298,7 +298,7 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.penanggungJawab.hp}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
 
@@ -309,13 +309,13 @@ function FormIdentitas({ config }: Props) {
                   type="text"
                   value={form.penanggungJawab.hp2}
                   readOnly
-                  className="flex-1 border border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500"
+                  className="flex-1 border border-solid border-gray-400 rounded-sm px-2 py-1 focus:outline-none focus:border-gray-500 box-border bg-transparent m-0 text-inherit font-[inherit]"
                 />
               </div>
             </div>
           </div>
           <div className="p-3 bg-white">
-            <h2 className="font-bold mb-3 text-[15px]">
+            <h2 className="font-bold mb-3 text-[15px] m-0">
               Pernyataan & Tanda Tangan
             </h2>
 
@@ -327,10 +327,10 @@ function FormIdentitas({ config }: Props) {
 
             <div className="flex justify-center md:justify-end pr-4">
               <div className="text-center w-96">
-                <p className="text-sm mb-1 font-bold">
+                <p className="text-sm mb-1 font-bold m-0">
                   Parakan, {tanggalHariIni}
                 </p>
-                <p className="text-sm mb-4">Yang Menyatakan,</p>
+                <p className="text-sm mb-4 m-0">Yang Menyatakan,</p>
                 <div className="mx-auto w-64 h-48 md:h-64 md:w-96 mb-2">
                   <BaseSignaturePad existingSignature={form.existingTtd} />
                 </div>
